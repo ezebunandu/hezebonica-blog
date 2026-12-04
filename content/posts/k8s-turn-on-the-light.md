@@ -9,8 +9,6 @@ originalURL = "https://ezebunandu.substack.com/p/k8s-turn-on-the-light"
 tags = ["substack-migration"]
 +++
 
-> Harnessing Kubernetes CronJobs and RBAC in Service of Energy Savings
-
 I think I might have just invented the most ridiculous way to turn off a lightbulb — using not one, not two, but three Kubernetes Cronjobs! How did I do it, you ask? I will tell you all about it in a moment, but first, I should start by telling you why. Part of what we will explore will involve talking about container and Kubernetes concepts and I’ll assume you have some basic familiarity. I’ll also explain the bits that really matter as we go. You can view the entire source code at [this link](https://github.com/ezebunandu/gohome/tree/main/hueScheduleWithOWM), if you would like to.
 
 Two of the exterior light fixtures outside my home are fitted with Phillips Hue bulbs. They are connected to a [Hue Bridge](https://www.philips-hue.com/en-ca/products/smart-light-accessories/hue-bridge-buying-guide) which allows them to be controlled with the Hue mobile app. This is all well and good, but I sometimes forget to turn them off during the day, wasting energy and racking up my electricity bill. I reckoned I needed to do something about this. The easiest, and perhaps rational thing to do, would have been to create an automation using the Hue mobile app, but where’s the fun in that?

@@ -9,8 +9,6 @@ originalURL = "https://ezebunandu.substack.com/p/a-container-of-what"
 tags = ["substack-migration"]
 +++
 
-> Exploring Container Images For Fun and Profit
-
 ### A Container of What?
 
 If you are familiar with containers, then you’ve probably heard them described as a way to bundle an application and its dependencies. Running an application as a container starts an isolated process or group of processes[1](#footnote-1) on a host using a bundle — the container image. The container image is the actual bundling of the application and dependencies. What are container images really made of though? How are they made even made? How about we go poking at container images to see what we can learn!

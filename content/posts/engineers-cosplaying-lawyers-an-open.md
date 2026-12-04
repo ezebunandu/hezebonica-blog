@@ -9,8 +9,6 @@ originalURL = "https://ezebunandu.substack.com/p/engineers-cosplaying-lawyers-an
 tags = ["substack-migration"]
 +++
 
-> Let us imagine that like me you also identify as a non-developer developer — someone who knows enough about programming to be dangerous.
-
 Let us imagine that like me you also identify as a non-developer developer — someone who knows enough about programming to be dangerous. You have been asked to build an automation project to solve a need for your team. Unlike other automation projects you have worked on in the past, this one would actually ship to “production” — It will serve customer traffic in some form in your production environment. You set off in panic and excitement to build the thing. To help you get started, you search your favorite code repository for a package or library that might be helpful. Aha, this must be my lucky day you think. You have found just the right package that does most of the heavy lifting for solving your use case. You open up your code editor, import the library and get coding with your favorite LLM companion to guide you.
 
 If you are anything like I was a few weeks ago, you probably didn’t even bother to read the license file for the library. Oh but Sam, It is open source. The code is right there on GitHub for anyone to use in whatever way they please. But is being on GitHub really all it takes to make a project open source? Could it have a license that might make it unattractive for us to use in a project that might be shipping to production? What even is open source software? What is a license and why should you care what the text of the license of a project on GitHub stipulates? What types of licenses might you want to avoid and what makes them particularly pernicious? Well, buckle up your seat belt and let us go on an adventure learning about open source licensing.
@@ -93,5 +91,3 @@ In part two of the blog post, I will delve into more details about the AGPL lice
 - [From Project to Profit: Commercial Open Source Software Licensing and Business Models](https://www.youtube.com/watch?v=Ck1gJIZ3Lr4)
 - [Open Source Software Licensing Basics for Corporate Users — Heather Meeker](https://www.youtube.com/watch?v=gF4b1TA5Q5w)
 - [Stockholm Platform Summit — Open Source as a Business](https://www.youtube.com/watch?v=e5dP9ytn7gA)
-
-Thanks for reading x Through Beginner's Eyes! Subscribe for free to receive new posts and support my work.
