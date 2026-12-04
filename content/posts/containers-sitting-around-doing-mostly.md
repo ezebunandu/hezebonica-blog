@@ -9,8 +9,6 @@ originalURL = "https://ezebunandu.substack.com/p/containers-sitting-around-doing
 tags = ["substack-migration"]
 +++
 
-> The Kubernetes Pause (Infra) Container through Beginner’s Eyes.
-
 ## The Mystery of the Pause Container
 
 If you peer under the hood of a Kubernetes cluster with a **container runtime** tool like **[crictl](https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/)** or **[Docker](https://docs.docker.com/get-started/docker-overview/)**, you might be surprised to discover that there is **a so-called Infra Container** that is launched for every Pod in the cluster. This container spends most of its life after the Pod is created in a sleep or pause state, hence its other moniker, the **pause container**.
@@ -264,4 +262,3 @@ If no signal are received, the process goes into a pause state inside of an infi
 - [Cgroups, namespaces, and beyond: what are containers made from?](https://www.youtube.com/watch?v=sK5i-N34im8)
 - [Julia Evan’s Blog: What even is a container: namespaces and cgroups](https://jvns.ca/blog/2016/10/10/what-even-is-a-container/)
 
-Thanks for reading x Through Beginner's Eyes! Subscribe for free to receive new posts and support my work.

@@ -206,5 +206,3 @@ In the end, I switched from using the cronjob on the VM external to the cluster 
 - [The New Stack Podcast: How the Kubernetes Gateway API Beats Network Ingress](https://pca.st/od9gvcdt)
 - [DevOps and Docker Talk Podcast: Gateway API](https://pca.st/a6b91ddx)
 - The Kubernetes Book, by Nigel Poulton
-
-Thanks for reading x Through Beginner's Eyes! Subscribe for free to receive new posts and support my work.
